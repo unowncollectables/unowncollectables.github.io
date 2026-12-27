@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-label="Stylized New 3DS title-manager preview">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#243044"/>
+      <stop offset="1" stop-color="#10161f"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#3d7cff"/>
+      <stop offset="1" stop-color="#5ad0de"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="780" rx="36" fill="url(#shell)"/>
+  <rect x="28" y="28" width="584" height="300" rx="18" fill="#07090d" stroke="#2a3344" stroke-width="6"/>
+  <rect x="48" y="48" width="544" height="260" rx="10" fill="#0d1522"/>
+  <rect x="48" y="48" width="544" height="42" fill="#121c2c"/>
+  <text x="68" y="76" fill="#eef3f8" font-family="Avenir Next, Segoe UI, sans-serif" font-size="18" font-weight="700">New3DS FBI</text>
+  <text x="500" y="76" fill="#5ad0de" font-family="ui-monospace, Menlo, monospace" font-size="14">v3.5.10</text>
+  <rect x="68" y="112" width="504" height="168" rx="12" fill="#101a2a" stroke="#2c3b52"/>
+  <text x="88" y="148" fill="#9aabc0" font-family="Avenir Next, Segoe UI, sans-serif" font-size="14">Selected title</text>
+  <text x="88" y="182" fill="#eef3f8" font-family="Avenir Next, Segoe UI, sans-serif" font-size="26" font-weight="700">Install CIA?</text>
+  <text x="88" y="214" fill="#c9d4e4" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">Nothing installs without Yes.</text>
+  <rect x="88" y="234" width="120" height="28" rx="8" fill="#1f8a5b"/>
+  <text x="148" y="253" text-anchor="middle" fill="#eafff4" font-family="Avenir Next, Segoe UI, sans-serif" font-size="14" font-weight="700">Yes</text>
+  <rect x="220" y="234" width="120" height="28" rx="8" fill="#3a4558"/>
+  <text x="280" y="253" text-anchor="middle" fill="#eef3f8" font-family="Avenir Next, Segoe UI, sans-serif" font-size="14" font-weight="700">No</text>
+  <rect x="28" y="348" width="584" height="404" rx="18" fill="#07090d" stroke="#2a3344" stroke-width="6"/>
+  <rect x="48" y="368" width="544" height="364" rx="10" fill="#0d1522"/>
+  <rect x="68" y="388" width="504" height="44" rx="10" fill="#152033"/>
+  <text x="88" y="416" fill="#eef3f8" font-family="Avenir Next, Segoe UI, sans-serif" font-size="16">SD card · cias</text>
+  <g font-family="Avenir Next, Segoe UI, sans-serif">
+    <rect x="68" y="448" width="504" height="48" rx="10" fill="#18263a" stroke="#3d7cff"/>
+    <circle cx="96" cy="472" r="10" fill="#5ad0de"/>
+    <text x="118" y="477" fill="#eef3f8" font-size="16">soulsilver3ds.cia</text>
+    <rect x="68" y="508" width="504" height="48" rx="10" fill="#152033"/>
+    <circle cx="96" cy="532" r="10" fill="#f0c36a"/>
+    <text x="118" y="537" fill="#eef3f8" font-size="16">platinum3ds.cia</text>
+    <rect x="68" y="568" width="504" height="48" rx="10" fill="#152033"/>
+    <circle cx="96" cy="592" r="10" fill="#6d7cff"/>
+    <text x="118" y="597" fill="#eef3f8" font-size="16">black2_3ds.cia</text>
+    <rect x="68" y="628" width="504" height="48" rx="10" fill="#152033"/>
+    <circle cx="96" cy="652" r="10" fill="#e07a6a"/>
+    <text x="118" y="657" fill="#eef3f8" font-size="16">Update my ports</text>
+  </g>
+  <rect x="68" y="692" width="504" height="18" rx="9" fill="#10161f"/>
+  <rect x="68" y="692" width="318" height="18" rx="9" fill="url(#bar)"/>
+  <circle cx="168" cy="338" r="7" fill="#5ad0de"/>
+  <circle cx="472" cy="338" r="7" fill="#3d7cff"/>
+</svg>
