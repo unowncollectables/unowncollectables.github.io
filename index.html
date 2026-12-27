@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unown Collectables — New 3DS Ports &amp; Tools</title>
+  <meta name="description" content="Open-source New Nintendo 3DS homebrew ports and tools from Unown Collectables. Bring your own game files.">
+  <meta name="theme-color" content="#0b1018">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#projects">Skip to projects</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">
+          <span class="brand-eye"></span>
+        </span>
+        <span class="brand-text">
+          <strong>Unown Collectables</strong>
+          <span>New 3DS ports &amp; tools</span>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#notice">BYO files</a>
+        <a href="https://github.com/unowncollectables" rel="noopener noreferrer">GitHub</a>
+        <a class="nav-discord" href="https://discord.gg/wMVpZcK7X" rel="noopener noreferrer">Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero wrap">
+      <div class="hero-copy">
+        <p class="eyebrow">Native New Nintendo 3DS homebrew</p>
+        <h1>Johto, Sinnoh, Unova, and more — running on the handheld itself.</h1>
+        <p class="lede">
+          Fan-made ports and tools for New 3DS, New 3DS XL, and New 2DS XL.
+          Source code only. You supply dumps of games you already own.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Browse projects</a>
+          <a class="btn btn-ghost" href="https://github.com/unowncollectables/patch-builder/releases/latest" rel="noopener noreferrer">Download Builder</a>
+          <a class="btn btn-discord" href="https://discord.gg/wMVpZcK7X" rel="noopener noreferrer">Join Discord</a>
+        </div>
+        <ul class="hero-meta">
+          <li>7 public projects</li>
+          <li>New 3DS family only</li>
+          <li>No ROMs hosted</li>
+        </ul>
+      </div>
+      <figure class="hero-device" aria-label="SoulSilver New 3DS gameplay capture">
+        <div class="device">
+          <button class="device-screen shot" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/readme/gameplay.gif" aria-label="Zoom SoulSilver gameplay capture">
+            <img
+              src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/readme/gameplay.gif"
+              alt="Capture tour of SoulSilver on New 3DS: Mahogany Town, party tools, DexNav, a Black 2 sprite battle, and Settings"
+              width="360"
+              height="439"
+            >
+          </button>
+          <p class="device-caption">SoulSilver native capture · click to zoom</p>
+        </div>
+      </figure>
+    </section>
+
+    <section class="notice wrap" id="notice" aria-labelledby="notice-title">
+      <div class="notice-card">
+        <p class="notice-kicker">Bring Your Own Game Files</p>
+        <h2 id="notice-title">Open-source code and tooling only</h2>
+        <p>
+          Every project on this page is source code, patches, and build tools.
+          No ROMs, ISOs, saves, or copyrighted game files are hosted or distributed here
+          or in the linked repositories. Build from dumps of games you own, on hardware you own.
+        </p>
+      </div>
+    </section>
+
+    <section class="projects wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Public repositories</p>
+          <h2 id="projects-title">Ports and tools</h2>
+        </div>
+        <div class="filters" role="tablist" aria-label="Project categories">
+          <button class="filter is-active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="pokemon">Pokémon Ports</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="other">Other Ports</button>
+          <button class="filter" type="button" role="tab" aria-selected="false" data-filter="tools">Tools</button>
+        </div>
+      </div>
+
+      <div class="grid" id="project-grid">
+        <article class="card" data-category="pokemon">
+          <div class="card-media">
+            <button class="shot" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/field-mahogany.png" aria-label="Zoom Mahogany Town screenshot">
+              <img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/field-mahogany.png" alt="Mahogany Town in Wide View with snow falling and the Johto map on the touch screen" width="400" height="488" loading="lazy">
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">Pokémon port</span>
+              <span class="status">SoulSilver on hardware · HeartGold experimental</span>
+            </div>
+            <h3>Pokémon HeartGold &amp; SoulSilver for New 3DS</h3>
+            <p>Native Johto port with stereoscopic 3D, Wide View, a near-60-fps overworld, and a touch-screen Pokégear. Built from the pret decompilation.</p>
+            <ul class="features">
+              <li>Wide View and 3D slider depth</li>
+              <li>Touch-screen map, party, and bag</li>
+              <li>GTS, Mystery Gift, and Pokéwalker</li>
+              <li>Optional Black 2 battle sprites</li>
+            </ul>
+            <div class="thumbs" aria-label="More HeartGold and SoulSilver screenshots">
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/field-route31.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/field-route31.png" alt="Route 31 in Wide View" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/battle-black2.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/battle-black2.png" alt="Wild battle with Black 2 sprites" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/battle-info.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/battle-info.png" alt="Battle companion info page" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/dexnav.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/dexnav.png" alt="DexNav species card on the Pokégear" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/settings-look.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/screens/settings-look.png" alt="Settings LOOK tab" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/readme/gameplay.gif"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds/main/assets/readme/gameplay.gif" alt="Gameplay capture tour" width="360" height="439" loading="lazy"></button>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/Pokemon-HeartGold-SoulSilver-New3ds" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="pokemon">
+          <div class="card-media">
+            <button class="shot" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/sunyshore-wide.png" aria-label="Zoom Sunyshore City screenshot">
+              <img src="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/sunyshore-wide.png" alt="Sunyshore City in Wide View with Tropius following and ambient rain" width="400" height="488" loading="lazy">
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">Pokémon port</span>
+              <span class="status">December 2026 work not yet on hardware</span>
+            </div>
+            <h3>Pokémon Platinum for New 3DS</h3>
+            <p>Native Sinnoh port with Wide View, stereoscopic 3D, a GPU-drawn picture, following Pokémon, and an in-game settings app.</p>
+            <ul class="features">
+              <li>Wide View and stereo 3D</li>
+              <li>Following Pokémon with a SoulSilver dump</li>
+              <li>Hunt tools, DexNav, and sharp text</li>
+              <li>Union Room trades over local wireless</li>
+            </ul>
+            <div class="thumbs" aria-label="More Platinum screenshots">
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/battle-wide.png"><img src="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/battle-wide.png" alt="Sunset wild battle in Wide View" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/settings.png"><img src="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/settings.png" alt="Platinum Settings app" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/bag-wide.png"><img src="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/bag-wide.png" alt="Bag screen in Wide View" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/spear-pillar.png"><img src="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/spear-pillar.png" alt="Spear Pillar with a following Pokémon" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/route210-rain.png"><img src="https://raw.githubusercontent.com/unowncollectables/3ds-platinum/main/assets/screens/route210-rain.png" alt="Route 210 in the rain" width="400" height="488" loading="lazy"></button>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/3ds-platinum" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="pokemon">
+          <div class="card-media">
+            <button class="shot" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/field-follower.png" aria-label="Zoom Black 2 Wide View screenshot">
+              <img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/field-follower.png" alt="A Unova town in Wide View with a following Pokémon and the C-Gear on the touch screen" width="400" height="488" loading="lazy">
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">Pokémon port</span>
+              <span class="status">Black 2 on hardware · White 2 not yet</span>
+            </div>
+            <h3>Pokémon Black 2 &amp; White 2 for New 3DS</h3>
+            <p>Native Unova port with widescreen 3D, stereoscopic depth, a smoother overworld, following Pokémon, and wild Pokémon on the map.</p>
+            <ul class="features">
+              <li>Widescreen 3D and stereo depth</li>
+              <li>Following Pokémon across all 649 species</li>
+              <li>Visible wild Pokémon on the map</li>
+              <li>Original DS sound driver</li>
+            </ul>
+            <div class="thumbs" aria-label="More Black 2 and White 2 screenshots">
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/field-wild.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/field-wild.png" alt="Follower and wild Pokémon on the wide top screen" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/settings-wide.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/settings-wide.png" alt="Settings LOOK tab with Widescreen 3D" width="400" height="488" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/settings-follower.png"><img src="https://raw.githubusercontent.com/unowncollectables/Pokemon-Black2-White2-New3ds/main/assets/screens/settings-follower.png" alt="Settings PLAY tab with Following Pokémon" width="400" height="488" loading="lazy"></button>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/Pokemon-Black2-White2-New3ds" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="pokemon">
+          <div class="card-media fallback-media">
+            <div class="fallback-panel">
+              <img class="fallback-banner" src="https://raw.githubusercontent.com/unowncollectables/Pokemon-Pinball-New3ds/main/cia/banner.png" alt="Pokémon Pinball Ruby and Sapphire New 3DS port banner" width="256" height="128" loading="lazy">
+              <p>Gameplay screenshots are not in the repository yet.</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">Pokémon port</span>
+              <span class="status">Work in progress</span>
+            </div>
+            <h3>Pokémon Pinball for New 3DS</h3>
+            <p>Native port of Pokémon Pinball: Ruby &amp; Sapphire. The whole table draws across both screens, with a follow-camera view and 3D slider depth.</p>
+            <ul class="features">
+              <li>Two-screen table at 1:1</li>
+              <li>Zoomed view that follows the ball</li>
+              <li>Stereo depth on the 3D slider</li>
+              <li>HOME Menu pause and save backups</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/Pokemon-Pinball-New3ds" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="other">
+          <div class="card-media">
+            <button class="shot" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-tfe-temple.png" aria-label="Zoom Serious Sam temple screenshot">
+              <img src="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-tfe-temple.png" alt="The approach to Hatshepsut's temple in Serious Sam: The First Encounter" width="400" height="480" loading="lazy">
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">Other port</span>
+              <span class="status">Played on hardware · still in progress</span>
+            </div>
+            <h3>Serious Sam Classic for New 3DS</h3>
+            <p>The First Encounter and The Second Encounter in one native install. Bring your own PC Classic <code>.gro</code> data.</p>
+            <ul class="features">
+              <li>Both Encounters, one HOME Menu title</li>
+              <li>C-stick and stylus aiming</li>
+              <li>Cleaner bottom-screen status display</li>
+              <li>Tested on a physical New 3DS</li>
+            </ul>
+            <div class="thumbs" aria-label="More Serious Sam screenshots">
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-selector.png"><img src="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-selector.png" alt="Game selector for both Encounters" width="400" height="480" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-menu.png"><img src="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-menu.png" alt="The First Encounter main menu" width="400" height="480" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-tfe-fight.png"><img src="https://raw.githubusercontent.com/unowncollectables/Serious-Sam-New3ds/main/assets/screens/sam-tfe-fight.png" alt="A Kleer skeleton in a temple courtyard" width="400" height="480" loading="lazy"></button>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/Serious-Sam-New3ds" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card card-wide" data-category="tools">
+          <div class="card-media builder-media">
+            <button class="shot" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/patch-builder/main/assets/builder-main.png" aria-label="Zoom Pokémon 3DS Builder window">
+              <img src="https://raw.githubusercontent.com/unowncollectables/patch-builder/main/assets/builder-main.png" alt="Pokémon 3DS Builder v1.6.3 Build page with no game files chosen" width="980" height="1000" loading="lazy">
+            </button>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">Windows tool</span>
+              <span class="status">Latest release v1.6.3</span>
+            </div>
+            <h3>Pokémon 3DS Patch Builder</h3>
+            <p>One Windows window that builds Platinum, SoulSilver, HeartGold, Pinball, Black 2, or White 2 from your own cartridge dump.</p>
+            <ul class="features">
+              <li>Checks the dump before it compiles</li>
+              <li>Optional SD card copy and HOME Menu CIA</li>
+              <li>Black 2 sprites and follower add-ons</li>
+              <li>In-app updates from GitHub releases</li>
+            </ul>
+            <div class="thumbs thumbs-wide" aria-label="More builder screenshots">
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/patch-builder/main/assets/builder-advanced.png"><img src="https://raw.githubusercontent.com/unowncollectables/patch-builder/main/assets/builder-advanced.png" alt="Builder Advanced page" width="980" height="1000" loading="lazy"></button>
+              <button class="thumb" type="button" data-zoom data-full="https://raw.githubusercontent.com/unowncollectables/patch-builder/main/assets/builder-troubleshooting.png"><img src="https://raw.githubusercontent.com/unowncollectables/patch-builder/main/assets/builder-troubleshooting.png" alt="Builder troubleshooting tools" width="980" height="1000" loading="lazy"></button>
+            </div>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/patch-builder/releases/latest" rel="noopener noreferrer">Download Builder</a>
+              <a class="btn btn-ghost" href="https://github.com/unowncollectables/patch-builder" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-category="tools">
+          <div class="card-media fallback-media">
+            <div class="fallback-panel">
+              <img class="fallback-banner" src="https://raw.githubusercontent.com/unowncollectables/New3DS-FBI/master/meta/banner_3ds.png" alt="New3DS FBI HOME Menu banner" width="256" height="128" loading="lazy">
+              <p>Title-manager screenshots are not in the repository yet.</p>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-kicker">
+              <span class="pill">3DS tool</span>
+              <span class="status">Release v3.5.10 · New 3DS family only</span>
+            </div>
+            <h3>New3DS-FBI</h3>
+            <p>A New 3DS fork of FBI for installing CIAs, managing files and saves, and updating local port titles. Installs beside original FBI.</p>
+            <ul class="features">
+              <li>CIA installs with Yes/No confirms</li>
+              <li>Local port updater with no downloads</li>
+              <li>Save backup, file manager, and FTP</li>
+              <li>Dark mode and accent colours</li>
+            </ul>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="https://github.com/unowncollectables/New3DS-FBI/releases/latest" rel="noopener noreferrer">Latest Release</a>
+              <a class="btn btn-ghost" href="https://github.com/unowncollectables/New3DS-FBI" rel="noopener noreferrer">View on GitHub</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>Unown Collectables</strong>
+        <p>Open-source New 3DS homebrew. Bring your own game files.</p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/unowncollectables" rel="noopener noreferrer">GitHub</a>
+        <a href="https://discord.gg/wMVpZcK7X" rel="noopener noreferrer">Discord</a>
+        <a href="https://github.com/unowncollectables/patch-builder/releases/latest" rel="noopener noreferrer">Download Builder</a>
+      </div>
+    </div>
+    <div class="wrap legal">
+      Pokémon is a trademark of Nintendo, Creatures, and GAME FREAK. Serious Sam is a trademark of Croteam.
+      These fan projects are not affiliated with or endorsed by those companies.
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <div class="lightbox-backdrop" data-close-lightbox></div>
+    <div class="lightbox-dialog" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption">
+      <button class="lightbox-close" type="button" data-close-lightbox aria-label="Close screenshot">Close</button>
+      <img id="lightbox-image" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
