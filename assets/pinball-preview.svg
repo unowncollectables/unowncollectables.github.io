@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 780" role="img" aria-label="Stylized New 3DS pinball preview">
+  <defs>
+    <linearGradient id="shell" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3a2a32"/>
+      <stop offset="1" stop-color="#161016"/>
+    </linearGradient>
+    <linearGradient id="ruby" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff5a6a"/>
+      <stop offset="1" stop-color="#8a1830"/>
+    </linearGradient>
+    <linearGradient id="sapphire" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5aa8ff"/>
+      <stop offset="1" stop-color="#163a8a"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2438"/>
+      <stop offset="1" stop-color="#0b1018"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="640" height="780" rx="36" fill="url(#shell)"/>
+  <rect x="28" y="28" width="584" height="300" rx="18" fill="#07090d" stroke="#2a3344" stroke-width="6"/>
+  <rect x="48" y="48" width="544" height="260" rx="10" fill="url(#table)"/>
+  <rect x="48" y="48" width="72" height="260" fill="url(#ruby)" opacity="0.85"/>
+  <rect x="520" y="48" width="72" height="260" fill="url(#sapphire)" opacity="0.85"/>
+  <g fill="#f0c36a" opacity="0.9">
+    <circle cx="84" cy="78" r="6"/><circle cx="84" cy="118" r="6"/><circle cx="84" cy="158" r="6"/><circle cx="84" cy="198" r="6"/><circle cx="84" cy="238" r="6"/><circle cx="84" cy="278" r="6"/>
+    <circle cx="556" cy="78" r="6"/><circle cx="556" cy="118" r="6"/><circle cx="556" cy="158" r="6"/><circle cx="556" cy="198" r="6"/><circle cx="556" cy="238" r="6"/><circle cx="556" cy="278" r="6"/>
+  </g>
+  <path d="M180 78h280c18 0 28 16 22 32l-28 78c-8 22-28 36-52 36H238c-24 0-44-14-52-36l-28-78c-6-16 4-32 22-32z" fill="#243044" stroke="#5ad0de" stroke-width="3"/>
+  <circle cx="250" cy="150" r="22" fill="#ff5a6a" filter="url(#glow)"/>
+  <circle cx="390" cy="150" r="22" fill="#5aa8ff" filter="url(#glow)"/>
+  <circle cx="320" cy="188" r="16" fill="#f0c36a"/>
+  <rect x="292" y="214" width="56" height="18" rx="4" fill="#0b1018" stroke="#f0c36a"/>
+  <text x="320" y="227" text-anchor="middle" fill="#f0c36a" font-family="ui-monospace, Menlo, monospace" font-size="11">12840</text>
+  <rect x="28" y="348" width="584" height="404" rx="18" fill="#07090d" stroke="#2a3344" stroke-width="6"/>
+  <rect x="48" y="368" width="544" height="364" rx="10" fill="url(#table)"/>
+  <rect x="48" y="368" width="72" height="364" fill="url(#ruby)" opacity="0.85"/>
+  <rect x="520" y="368" width="72" height="364" fill="url(#sapphire)" opacity="0.85"/>
+  <g fill="#f0c36a" opacity="0.9">
+    <circle cx="84" cy="400" r="6"/><circle cx="84" cy="448" r="6"/><circle cx="84" cy="496" r="6"/><circle cx="84" cy="544" r="6"/><circle cx="84" cy="592" r="6"/><circle cx="84" cy="640" r="6"/><circle cx="84" cy="688" r="6"/>
+    <circle cx="556" cy="400" r="6"/><circle cx="556" cy="448" r="6"/><circle cx="556" cy="496" r="6"/><circle cx="556" cy="544" r="6"/><circle cx="556" cy="592" r="6"/><circle cx="556" cy="640" r="6"/><circle cx="556" cy="688" r="6"/>
+  </g>
+  <path d="M168 430c40-36 264-36 304 0v168c0 48-40 86-88 86H256c-48 0-88-38-88-86V430z" fill="#1a2233" stroke="#c9d4e4" stroke-width="3"/>
+  <path d="M214 640l52-46 18 22-52 46z" fill="#dfe7f2"/>
+  <path d="M426 640l-52-46-18 22 52 46z" fill="#dfe7f2"/>
+  <circle cx="320" cy="560" r="18" fill="#f4f7fb" stroke="#9aabc0" stroke-width="3"/>
+  <circle cx="320" cy="500" r="10" fill="#ff5a6a"/>
+  <circle cx="280" cy="470" r="8" fill="#5aa8ff"/>
+  <circle cx="360" cy="470" r="8" fill="#f0c36a"/>
+  <rect x="248" y="688" width="144" height="22" rx="6" fill="#0b1018" stroke="#5ad0de"/>
+  <text x="320" y="704" text-anchor="middle" fill="#5ad0de" font-family="Avenir Next, Segoe UI, sans-serif" font-size="12" font-weight="700">TWO-SCREEN TABLE</text>
+  <circle cx="168" cy="338" r="7" fill="#5ad0de"/>
+  <circle cx="472" cy="338" r="7" fill="#f0c36a"/>
+</svg>
